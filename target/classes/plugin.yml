@@ -1,0 +1,9 @@
+name: trialPlugin
+version: 1.0.0
+main: me.ZitrZ.org.Main
+
+api-version: '1.21'
+
+commands:
+  startSupplyDrop:
+  addSupplyDrop:

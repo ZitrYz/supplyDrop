@@ -1,0 +1,2 @@
+message_start_supply: "§aA supply drop appeared in: {world}, at: {x}, {y}, {z}. You have §c{time} §ato get to it!"
+massgae_end_supply: "§cSupply drop just disappeared!"
